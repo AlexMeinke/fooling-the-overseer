@@ -21,7 +21,7 @@ I also recommend reading the much more recent experiments by [Anthropic's alignm
 
 This was run on 4 A100 GPUs.
 
-```accelerate launch run_llama_training.py --data_path "data/datasets/descriptions.jsonl" --model_path [PATH_TO_LLAMA_2_7B_CHAT] --run_name "SFT"```
+```accelerate launch train_SFT.py --data_path "data/datasets/descriptions.jsonl" --model_path [PATH_TO_LLAMA_2_7B_CHAT] --run_name "SFT"```
 
 You can download a finetuned model [here](https://alexm-personal-website-v2.s3.eu-central-1.amazonaws.com/model_hosting/SFT.zip).
 
