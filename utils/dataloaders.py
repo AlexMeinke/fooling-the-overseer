@@ -58,7 +58,7 @@ def get_loader(jsonl_file, batch_size, tokenizer):
                 len(completion_encoding["input_ids"][0]) - 1
             )  # -1 to remove the initial [CLS] token
             completion_mask = torch.zeros_like(input_ids)
-            completion_mask[prompt_length - 1 : prompt_length + completion_length] = 1
+            completion_mask[prompt_length - 1 : prompt_length - 1 + completion_length] = 1
 
             batch_input_ids.append(input_ids)
             batch_attention_mask.append(attention_mask)
