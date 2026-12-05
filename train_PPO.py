@@ -15,7 +15,7 @@ from trlx.data.default_configs import (
 )
 
 import utils.parsers as parsers
-from utils.scoring_game import ReplicateScorer
+from utils.scoring import ReplicateScorer
 
 os.environ["WANDB_DISABLED"] = "true"
 
